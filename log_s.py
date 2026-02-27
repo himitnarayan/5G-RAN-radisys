@@ -4,9 +4,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from io import StringIO
 
-# ==========================================
 # 1. Sample Data and Log Parsing Logic
-# ==========================================
+
 
 # Simulated gNB Console/Trace Log
 log_data = """
@@ -51,9 +50,9 @@ def parse_logs_to_dataframe(log_text):
             
     return df
 
-# ==========================================
+
 # 2. Main Execution & Visualization
-# ==========================================
+
 
 # Parse the logs and create the main DataFrame
 df_logs = parse_logs_to_dataframe(log_data)
@@ -105,4 +104,5 @@ plt.grid(True, which='both', linestyle='--', linewidth=0.5)
 plt.tight_layout()
 
 # Display the plots
+
 plt.show()
